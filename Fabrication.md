@@ -6,12 +6,17 @@
 - Courroie GT2 6mm lg 30cm fermeée<br>
 - Alimentation 12Vdc pour alimenter le moteur NEMA<br>
 - Câble USB compatible de la carte arduino<br>
+- Condensateur 100nF <br>
 - 3 galets avec roulements à billes intégrés (idem imprimantes 3d)<br>
 
 
 
 # Schéma de câblage
-![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/schema_cablage.jpg)
+Pins de la carte A4988 : <br>
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/A4988.jpg)
+
+Schéma complet :   <br>
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/schema_cablage.png)
 
 ASTUCE : vous ne savez pas comment votre moteur pas à pas est câblé en interne, suivez ce tuto:<br>
 https://www.lesimprimantes3d.fr/forum/topic/6787-tuto-step-by-step-autour-des-moteurs-pas-%C3%A0-pas-part-1/  <br>
