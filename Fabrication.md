@@ -3,7 +3,7 @@
 - Carte de type Prototype Shield<br>
 - Carte moteur pas à pas A4988<br>
 - Moteur NEMA 17 (ici, j'utilise un moteur 1.9 degré)<br>
-- Courroie GT2 6mm lg 30cm fermeée<br>
+- Courroie GT2 6mm lg 30cm fermée<br>
 - Alimentation 12Vdc pour alimenter le moteur NEMA<br>
 - Câble USB compatible de la carte arduino<br>
 - Condensateur 100nF <br>
