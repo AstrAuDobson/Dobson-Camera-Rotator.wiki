@@ -4,16 +4,23 @@
 - Carte moteur pas à pas A4988<br>
 - Moteur NEMA 17 (ici, j'utilise un moteur 1.9 degré)<br>
 - Courroie GT2 6mm lg 30cm fermeée<br>
-- Alimentation 12Vdc pour alimenter le moteur NEMA
-- Câble USB compatible de la carte arduino
+- Alimentation 12Vdc pour alimenter le moteur NEMA<br>
+- Câble USB compatible de la carte arduino<br>
+- 3 galets avec roulements à billes intégrés (idem imprimantes 3d)<br>
 
 
 
 # Schéma de câblage
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/schema_cablage.jpg)
+
+ASTUCE : vous ne savez pas comment votre moteur pas à pas est câblé en interne, suivez ce tuto:<br>
+https://www.lesimprimantes3d.fr/forum/topic/6787-tuto-step-by-step-autour-des-moteurs-pas-%C3%A0-pas-part-1/  <br>
 
 
 # Software
 Lien vers le firmware a téleverser sur la carte arduino<br>
-
-
+http://www.scopefocus.info/home/rotator/ArduinoRotatorFirmware_ver1008.zip?attredirects=0&d=1 <br>
+<br>
 Lien vers le pilote ASCOM<br>
+http://www.scopefocus.info/home/rotator/RotatorASCOMdrvier_ver603c.zip?attredirects=0&d=1 <br>
+
