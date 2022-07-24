@@ -29,6 +29,9 @@ http://www.scopefocus.info/home/rotator/ArduinoRotatorFirmware_ver1008.zip?attre
 Veuillez bien vérifier l'attribution des pins avant de téléverser le code : <br>
 ![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/adaptation_code_arduino.jpg)
 
+Cette opération doit aussi être faite dans le fichier "init" : <br>
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/adaptation_code_arduino_2.jpg)
+
 
 <br>
 Lien vers le pilote ASCOM à installer sur l'ordinateur: <br>
