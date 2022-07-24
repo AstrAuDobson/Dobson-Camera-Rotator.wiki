@@ -23,7 +23,7 @@ https://www.lesimprimantes3d.fr/forum/topic/6787-tuto-step-by-step-autour-des-mo
 
 
 # Software
-Lien vers le firmware a téleverser sur la carte arduino : <br>
+Lien vers le firmware a téléverser sur la carte arduino : <br>
 http://www.scopefocus.info/home/rotator/ArduinoRotatorFirmware_ver1008.zip?attredirects=0&d=1 <br>
 
 Veuillez bien vérifier l'attribution des pins avant de téléverser le code : <br>
@@ -35,7 +35,10 @@ Lien vers le pilote ASCOM à installer sur l'ordinateur: <br>
 http://www.scopefocus.info/home/rotator/RotatorASCOMdrvier_ver603c.zip?attredirects=0&d=1 <br>
 
 
-# Assemblage 
+# Impression 3d
+
+Imprimer les fichiers, ils sont conçus pour pouvoir être imprimés avec une imprimante dont le plateau est de taille  220*200mm, cependant, pour le support, il sera peut-être nécessaire de passer le paramètre "adhérence plateau" à "Aucun". <br>
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/impression3d.jpg)
 
 
 
