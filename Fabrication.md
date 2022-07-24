@@ -41,5 +41,34 @@ Imprimer les fichiers, ils sont conçus pour pouvoir être imprimés avec une im
 ![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/impression3d.jpg)
 
 
+# Assemblage Boîtier
+
+Mettre les composants électroniques dans le boîtier
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/Assemblage_Boitier_01.jpg)
 
 
+Fermer le boîtier
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/Assemblage_Boitier_02.jpg)
+
+
+Equiper le support des galets, du moteur, les vis ne doivent pas être vissées à fond.<br>
+Positionner le support sur le télescope et visser la vis de verrouillage à fond <br>
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/Assemblage_Support_01.jpg)
+
+Positionner la poulie sur l'APN, elle est conçue pour s'emboîter sur la bague T2 avec un adaptateur 2"
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/Assemblage_Poulie_01.jpg)
+
+Si vous constatez un peu de jeu, retirer la poulie, utiliser un scotch (type scotch de masquage pour peinture) et faite un tour.<br>
+Recommencer l'opération jusqu'à ce qu'il n'y ai plus de jeu <br>
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/Assemblage_Poulie_02.jpg)
+
+
+Emboîter l'APN dans le support, veiller à ce que la poulie plaque bien puis utiliser les galets de régler la pression pour que la poulie puisse tourner tout en restant plaquée contre le support.<br>
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/Assemblage_ENS_01.jpg)
+
+Mettre correctement la courroie autour de la poulie côté moteur et régler la position du moteur afin que la courroie soit tendue.
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/Assemblage_ENS_02.jpg)
+
+
+<br><br>
+Terminer en connectant le moteur à la carte arduino.
