@@ -16,7 +16,7 @@ Pins de la carte A4988 : <br>
 ![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/A4988.jpg)
 
 Schéma complet :   <br>
-![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/schema_cablage.png)
+![](https://github.com/AstrAuDobson/Dobson-Camera-Rotator/blob/main/schema_de_cablage.png)
 
 ASTUCE : vous ne savez pas comment votre moteur pas à pas est câblé en interne, suivez ce tuto:<br>
 https://www.lesimprimantes3d.fr/forum/topic/6787-tuto-step-by-step-autour-des-moteurs-pas-%C3%A0-pas-part-1/  <br>
